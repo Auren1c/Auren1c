@@ -11,6 +11,7 @@ Building **75+ production web scrapers, structured datasets, and AI-agent-ready 
 | API | Use Case | Link |
 |---|---|---|
 | Meta Ads Library Scraper | Facebook & Instagram ad copy, creatives, CTAs (keyless) | [Docs](https://diaphano.us/actors/meta-ads-library-scraper/) |
+| Polymarket Prediction Markets | Live Yes/No odds, 24h volume, liquidity & CLOB orderbooks | [Apify](https://apify.com/aurenic/polymarket-prediction-markets-scraper) |
 | BidNet Direct Scraper | Government RFPs, bids & procurement monitoring | [Docs](https://diaphano.us/actors/bidnet-direct-scraper/) |
 | Kalshi Prediction Markets | Live market odds, events & orderbook data | [Docs](https://diaphano.us/actors/kalshi-prediction-markets-scraper/) |
 | ATS Jobs Scraper | Greenhouse, Lever, Ashby & Workday job feeds | [Docs](https://diaphano.us/actors/ats-jobs-scraper/) |
